@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0 ;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;         
+}
+
+.container .nav {
+    background-color: rgb(52, 52, 56);
+    min-height: 100vh;
+    width: 14rem;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.logoe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 4rem;
+    color: white;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 2rem;
+    font-weight: 100;
+    font-size: 1.3rem;
+    border: none;
+    gap: 0.3rem;
+    background-color: transparent;
+        color: white;
+
+}
+
+.container .nav > div:last-child {
+    margin-top: auto;            
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2rem;  
+}
+
+#logout {
+    border: 1px solid gray;
+    padding: 5px 40px;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.content {
+    flex: 1;                   
+    background-color: rgb(211, 194, 228);
+}
+
+.n {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(160, 213, 229);
+    padding: 20px;
+    width: 100%;
+}
+
+
+.head{
+    font-size: 2rem;
+    padding-top: 2rem;
+    padding-left: 2rem;
+    font-weight: 800;
+}
+
+
+.grd{
+    margin-top: 2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 1rem;
+}
+
+
+.structure{
+
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    padding: 1rem;
+    border-radius: 1rem;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.im{
+    border: 1px solid rgb(230, 228, 228);
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: rgb(230, 228, 228);
+}
+
+
+.name{
+    margin-top: 1rem;
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+
+
+.developer{
+    margin-top: 0.5rem;
+    color: gray;
+}
+
+
+.bt{
+    display: flex;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.bt button{
+    padding: 0.5rem;
+    border: 1px solid black;
+    border-radius: 0.6rem;
+}
+
+
+.msg{
+    background-color: rgb(65, 65, 235);
+}
+
+
+ .bt .delete{
+    border: 1px solid red;
+    color: red;
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: rgb(205, 200, 200);
+}
